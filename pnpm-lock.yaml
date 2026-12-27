@@ -4369,8 +4369,8 @@ importers:
         specifier: workspace:*
         version: link:../../tooling/configs/vite-config
       '@sqlite.org/sqlite-wasm':
-        specifier: 3.53.4-build1
-        version: 3.53.4-build1
+        specifier: 3.53.4-build2
+        version: 3.53.4-build2
       '@types/node':
         specifier: catalog:typescript
         version: 24.13.4
@@ -11689,8 +11689,8 @@ packages:
   '@speed-highlight/core@1.2.24':
     resolution: {integrity: sha512-qeW2e1l78afw8VhRPfPQ1Gjj+KU5XFQ/OFV5ti6eTa9bruO7mJyZtA4vw0ofqmA3tKCkROE9xLk3VZoeRc98nw==}
 
-  '@sqlite.org/sqlite-wasm@3.53.4-build1':
-    resolution: {integrity: sha512-U8pvL0patYHMgieD8JxxYJTlh9m1LUX8+BDYb7MiKQzBI89f2qbdmdcG/PvnPaLm9wsBbv4VlVG453ixnxBOnA==}
+  '@sqlite.org/sqlite-wasm@3.53.4-build2':
+    resolution: {integrity: sha512-kQVArGJA4z7s56Dm8t+eTBXad4LiohuVj9pfgDNOcxa+Ic5xMrWlLPTq6cT0hw5S4MIvtpsraW+B0wD+IPvC7A==}
     engines: {node: '>=22'}
 
   '@standard-schema/spec@1.1.0':
@@ -11710,6 +11710,7 @@ packages:
 
   '@storyblok/react@6.1.11':
     resolution: {integrity: sha512-r6+1DOxuA8kQp3n+hiwM8ZOL4vlmZGY+522WYn3nxmi6zaIx2AYJxp972WcI7xfyJf72O93/u5kZHT55yhoTxQ==}
+    deprecated: Vulnerable to stored XSS (GHSA-3php-fr37-9h54). Upgrade to 6.1.12 or later.
     peerDependencies:
       next: ^13 || ^14 || ^15 || ^16
       react: ^17 || ^18 || ^19
@@ -22066,7 +22067,7 @@ snapshots:
 
   '@speed-highlight/core@1.2.24': {}
 
-  '@sqlite.org/sqlite-wasm@3.53.4-build1': {}
+  '@sqlite.org/sqlite-wasm@3.53.4-build2': {}
 
   '@standard-schema/spec@1.1.0': {}
 
