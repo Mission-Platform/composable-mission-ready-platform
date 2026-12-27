@@ -6,7 +6,7 @@
   "type": "module",
   "engines": {
     "node": "24.19.0",
-    "pnpm": "12.4.2"
+    "pnpm": "12.10.0"
   },
   "scripts": {
     "prepare": "husky",
@@ -83,5 +83,5 @@
     "vscode-langservers-extracted": "catalog:utilities",
     "typescript": "catalog:typescript"
   },
-  "packageManager": "pnpm@12.4.2+sha512.08adc6613180275c7c9edada39dcf08c9c61ad4e7eaf330a4f3461f102b0f907423454d117f98e72d47fef0616070644d7bffc973a6a57f5090a6d7c368b07c9"
+  "packageManager": "pnpm@12.10.0+sha512.122a7b6ddf9d40268bc0db1a9780899b95e4fa8badfca7bd450615ad8cf7c2659f5f569c20ed7c53886bc7b08d0d50a54f4ad50706847f5682ec6c5048416539"
 }
