@@ -231,7 +231,7 @@ catalogs:
   default:
     '@types/luxon':
       specifier: ^3.7.5
-      version: 3.7.5
+      version: 3.7.6
     capnweb:
       specifier: 0.12.0
       version: 0.12.0
@@ -3849,7 +3849,7 @@ importers:
         version: 0.23.0(jiti@2.7.0)(postcss@8.5.28)(sass-embedded@1.104.1)(sass@1.104.1)(tsdown@0.23.0)(yaml@2.9.1)
       '@types/luxon':
         specifier: 'catalog:'
-        version: 3.7.5
+        version: 3.7.6
       '@types/node':
         specifier: catalog:typescript
         version: 24.13.4
@@ -5983,7 +5983,7 @@ importers:
         version: link:../../tooling/vite/forge
       '@types/luxon':
         specifier: 'catalog:'
-        version: 3.7.5
+        version: 3.7.6
       '@types/node':
         specifier: catalog:typescript
         version: 24.13.4
@@ -6961,7 +6961,7 @@ importers:
         version: 0.23.0(jiti@2.7.0)(postcss@8.5.28)(sass-embedded@1.104.1)(sass@1.104.1)(tsdown@0.23.0)(yaml@2.9.1)
       '@types/luxon':
         specifier: 'catalog:'
-        version: 3.7.5
+        version: 3.7.6
       '@types/node':
         specifier: catalog:typescript
         version: 24.13.4
@@ -7405,7 +7405,7 @@ importers:
         version: 0.23.0(jiti@2.7.0)(postcss@8.5.28)(sass-embedded@1.104.1)(sass@1.104.1)(tsdown@0.23.0)(yaml@2.9.1)
       '@types/luxon':
         specifier: 'catalog:'
-        version: 3.7.5
+        version: 3.7.6
       '@types/node':
         specifier: catalog:typescript
         version: 24.13.4
@@ -7780,7 +7780,7 @@ importers:
         version: 0.23.0(jiti@2.7.0)(postcss@8.5.28)(sass-embedded@1.104.1)(sass@1.104.1)(tsdown@0.23.0)(yaml@2.9.1)
       '@types/luxon':
         specifier: 'catalog:'
-        version: 3.7.5
+        version: 3.7.6
       '@types/node':
         specifier: catalog:typescript
         version: 24.13.4
@@ -7925,7 +7925,7 @@ importers:
         version: 0.23.0(jiti@2.7.0)(postcss@8.5.28)(sass-embedded@1.104.1)(sass@1.104.1)(tsdown@0.23.0)(yaml@2.9.1)
       '@types/luxon':
         specifier: 'catalog:'
-        version: 3.7.5
+        version: 3.7.6
       '@types/node':
         specifier: catalog:typescript
         version: 24.13.4
@@ -11710,6 +11710,7 @@ packages:
 
   '@storyblok/react@6.1.11':
     resolution: {integrity: sha512-r6+1DOxuA8kQp3n+hiwM8ZOL4vlmZGY+522WYn3nxmi6zaIx2AYJxp972WcI7xfyJf72O93/u5kZHT55yhoTxQ==}
+    deprecated: Vulnerable to stored XSS (GHSA-3php-fr37-9h54). Upgrade to 6.1.12 or later.
     peerDependencies:
       next: ^13 || ^14 || ^15 || ^16
       react: ^17 || ^18 || ^19
@@ -12784,8 +12785,8 @@ packages:
   '@types/kdbush@3.0.5':
     resolution: {integrity: sha512-tdJz7jaWFu4nR+8b2B+CdPZ6811ighYylWsu2hpsivapzW058yP0KdfZuNY89IiRe5jbKvBGXN3LQdN2KPXVdQ==}
 
-  '@types/luxon@3.7.5':
-    resolution: {integrity: sha512-jJ41Q4z6ZVO260MNDdHfW7+7a5iMiX8Mr6ZJHcmgrvhZha6dz5704o/lF2kKl6URjH6ivEL97w9xS/MgpJEphg==}
+  '@types/luxon@3.7.6':
+    resolution: {integrity: sha512-6KSjliQAXK8ZLgFQO4B7iE4Rpf/B3rItzCFuXezBY/XIAGxOdLd7vRNK9/StRPwiS/yJsVbB7HKpW46B8tcEuQ==}
 
   '@types/mdast@4.0.4':
     resolution: {integrity: sha512-kGaNbPh1k7AFzgpud/gMdvIm5xuECykRR+JnWKQno9TAXVa6WIVCGTPvYGekIDL4uwCZQSYbUxNBSb1aUo79oA==}
@@ -24110,7 +24111,7 @@ snapshots:
 
   '@types/kdbush@3.0.5': {}
 
-  '@types/luxon@3.7.5': {}
+  '@types/luxon@3.7.6': {}
 
   '@types/mdast@4.0.4':
     dependencies:
